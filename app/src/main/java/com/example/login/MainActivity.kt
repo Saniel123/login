@@ -31,7 +31,6 @@ class MainActivity : AppCompatActivity() {
         val tvMessage = findViewById<TextView>(R.id.tvMessage)
         val tvTitle = findViewById<TextView>(R.id.tvTitle)
 
-
         btnLogin.setOnClickListener {
             val username = etUsername.text.toString().trim()
             val password = etPassword.text.toString().trim()
